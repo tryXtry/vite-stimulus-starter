@@ -1,6 +1,6 @@
 # Stimulus Template Conversion Todo List
 
-- [ ] Install `@hotwired/stimulus`
+- [x] Install `@hotwired/stimulus`
 - [ ] Create `src/application.js` to initialize Stimulus
 - [ ] Set up automatic controller loading in `src/controllers/index.js`
 - [ ] Update `src/main.js` to boot the application
