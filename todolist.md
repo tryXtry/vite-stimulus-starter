@@ -6,4 +6,4 @@
 - [x] Update `src/main.js` to boot the application
 - [x] Convert `src/counter.js` to `src/controllers/counter_controller.js`
 - [x] Update `index.html` to use the new Stimulus controller
-- [ ] Clean up unused files and code
+- [x] Clean up unused files and code
